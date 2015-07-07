@@ -16,4 +16,14 @@ Algunos de estos campos deberán ser cumplimentados de forma obligatoria; otros 
 * <b>Nombre tutor 2</b>: nombre del segundo tutor legal.
 * <b>Apellidos tutor 2</b>: apellidos del segundo tutor legal.
 * <b>Correo de contacto</b>: correo al que se enviarán las credenciales del nuevo usuario para que pueda acceder a su cuenta.
-* <b>Exito</b>: este último campo no se debe tocar. Servirá para mostrar mensajes de error cuando haya algún problema al crear el nuevo usuario.
+* <b>Éxito</b>: este último campo no se debe tocar. Servirá para mostrar mensajes de error cuando haya algún problema al crear el nuevo usuario.
+
+# Elegir Unidad Organizativa
+
+Antes de crear los usuarios se debe seleccionar la Unidad Organizativa donde van a ser emplazados. Antes hablamos que se podía escribir la ruta de la U.O. de forma manual pero que también podríamos usar la utilidad que tiene incorporada el complemento.
+
+Esta utilidad cambiará el valor de dicho campo en esa hoja de cálculo para todos los usuarios a crear. Lo recomendable entonces es que crees diferentes hojas en la misma Spreadsheet y que vayas cumplimentando los datos de los usuarios en función de la Unidad Organizativa a la que vayan a pertenecer. Cuando ya hayas cumplimentado los datos, en cada hoja seleccionas la Unidad Organizativa en la que se emplazarán.
+
+# Crear usuarios
+
+Por último, esta utilidad se encargará de validar los datos introducidos en la hoja de cálculo y de crear los usuarios si la validación es correcta. Además, si el usuario se ha creado, le envía un correo electrónico a la dirección de contacto con las credenciales de acceso a su nueva cuenta.
