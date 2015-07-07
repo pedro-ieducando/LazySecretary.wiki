@@ -3,10 +3,17 @@
 Esta utilidad habrá de ejecutarse la primera, antes de introducir ningún dato en la hoja. De esta manera, se crearán en la primera fila una serie de campos que indicarán la forma de cumplimentar los datos. 
 
 Algunos de estos campos deberán ser cumplimentados de forma obligatoria; otros podrán quedar vacíos, ya que no serán necesarios para la creación del usuario (aunque sí útiles en algunos casos). Los campos que se crearán serán:
-* Nombre de usuario: nombre que tendrá el nuevo usuario en el dominio (ejemplo: manuel.ruiz).
-* Contraseña: contraseña asignada a la nueva cuenta.
-* Nombre
-* Apellidos
-* Dominio: dominio en el que se creará la cuenta. Puede ser que la cuenta de Google Apps tenga más de un dominio, por lo que habrá que decidir en que dominio se le creará cuenta al nuevo usuario (ejemplo: colegio.com).
-* Unidad organizativa: lo habitual es ordenar a los usuarios por unidad organizativa, por lo que se habrá de decidir una para introducir al nuevo usuario. Puedes hacerlo introduciendo la ruta de la unidad organizativa a mano o seleccionándola desde la opción correspondiente en el menú del complemento.
-* 
+* <b>Nombre de usuario</b>: nombre que tendrá el nuevo usuario en el dominio (ejemplo: manuel.ruiz).
+* <b>Contraseña</b>: contraseña asignada a la nueva cuenta.
+* Nombre</b>: nombre del usuario.
+* <b>Apellidos</b>: apellidos del alumno.
+* <b>Dominio</b>: dominio en el que se creará la cuenta. Puede ser que la cuenta de Google Apps tenga más de un dominio, por lo que habrá que decidir en que dominio se le creará cuenta al nuevo usuario (ejemplo: colegio.com).
+* <b>Unidad organizativa</b>: lo habitual es ordenar a los usuarios por unidad organizativa, por lo que se habrá de decidir una para introducir al nuevo usuario. Puedes hacerlo introduciendo la ruta de la unidad organizativa a mano o seleccionándola desde la opción correspondiente en el menú del complemento.
+* <b>Centro</b>: centro educativo al que pertenece.
+* <b>Grupo</b>: grupo al que se asignará.
+* <b>Nombre tutor 1</b>: nombre del primer tutor legal del usuario (esto esta pensado para cuando los usuarios sean alumnos del centro).
+* <b>Apellidos tutor 1</b>: apellidos del primer tutor legal.
+* <b>Nombre tutor 2</b>: nombre del segundo tutor legal.
+* <b>Apellidos tutor 2</b>: apellidos del segundo tutor legal.
+* <b>Correo de contacto</b>: correo al que se enviarán las credenciales del nuevo usuario para que pueda acceder a su cuenta.
+* <b>Exito</b>: este último campo no se debe tocar. Servirá para mostrar mensajes de error cuando haya algún problema al crear el nuevo usuario.
