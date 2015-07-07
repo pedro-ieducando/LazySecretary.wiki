@@ -6,4 +6,4 @@ LazySecretary es un complemento para las hojas de cálculo de Google que va a pe
 
 Puedes instalar el complemento en una hoja de cálculo cualquiera, puedes hacerlo de dos formas.
 
-Desde la galería de complementos, a la que podrás acceder desde el menú principal. Debes ir a "Complementos" > "Obtener complementos..." y en el cuadro de búsqueda situado en la parte superior derecha introducir "LazySecretary" y pulsar "Intro". Si haces click en el botón "+ Gratis" se añadirá el complemento a la hoja de cálculo.
+Desde la galería de complementos, a la que podrás acceder desde el menú principal. Debes ir a "Complementos" > "Obtener complementos..." y en el cuadro de búsqueda situado en la parte superior derecha introducir "LazySecretary" y pulsar "Intro". Si haces click en el botón "+ Gratis" se añadirá el complemento a la hoja de cálculo, después de que se te haya solicitado autorización para administrar algunos aspectos de tu dominio.
