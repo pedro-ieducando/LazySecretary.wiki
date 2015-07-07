@@ -1,4 +1,3 @@
-<div style="text-align: justify;">
 # Inicializar hoja
 
 Esta utilidad habrá de ejecutarse la primera, antes de introducir ningún dato en la hoja. De esta manera, se crearán en la primera fila una serie de campos que indicarán la forma de cumplimentar los datos. 
@@ -32,4 +31,3 @@ Para seleccionar la Unidad Organizativa, selecciona la opción correspondiente e
 Por último, esta utilidad se encargará de validar los datos introducidos en la hoja de cálculo y de crear los usuarios en caso de que la validación sea correcta. Además, si el usuario se ha creado correctamente se enviará un correo electrónico a la dirección de contacto con las credenciales de acceso a su nueva cuenta.
 
 Si tenemos varias hojas dentro de una misma Spreadsheet, deberemos ejecutar esta utilidad en cada una de las que tengan usuarios a crear.
-</div>
