@@ -8,5 +8,3 @@ Puedes instalar el complemento en una hoja de cálculo cualquiera, desde la gale
 
 Cuando se haya instalado, pulsa F5 para actualizar la página. La hoja de cálculo se recargará y el complemento ya debería estar operativo.
 
-Para saber como usar el complemento, ve a esta sección de la wiki.
-
