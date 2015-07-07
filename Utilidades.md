@@ -1,3 +1,4 @@
+<div style="text-align: justify;">
 # Inicializar hoja
 
 Esta utilidad habrá de ejecutarse la primera, antes de introducir ningún dato en la hoja. De esta manera, se crearán en la primera fila una serie de campos que indicarán la forma de cumplimentar los datos. 
@@ -24,8 +25,11 @@ Antes de crear los usuarios se debe seleccionar la Unidad Organizativa donde van
 
 Esta utilidad cambiará el valor de dicho campo en esa hoja de cálculo para todos los usuarios a crear. Lo recomendable entonces es que crees diferentes hojas en la misma Spreadsheet y que vayas cumplimentando los datos de los usuarios en función de la Unidad Organizativa a la que vayan a pertenecer. Cuando ya hayas cumplimentado los datos, en cada hoja seleccionas la Unidad Organizativa en la que se emplazarán.
 
-Para seleccionar la Unidad Organizativa, selecciona la opción correspondiente en el menú del complemento. Se abrirá un cuadro de diálogo en el que habrás de pulsar el botón "Cargar Un. Org." para que aparezcan todas las unidades organizativas de tu dominio en el desplegable de la izquierda. Elige una y pulsa el botón "Seleccionar". El cuadro de diálogo se cerrará y todos los usuarios de la hoja 
+Para seleccionar la Unidad Organizativa, selecciona la opción correspondiente en el menú del complemento. Se abrirá un cuadro de diálogo en el que habrás de pulsar el botón "Cargar Un. Org." para que aparezcan todas las unidades organizativas de tu dominio en el desplegable de la izquierda. Elige una y pulsa el botón "Seleccionar". El cuadro de diálogo se cerrará y todos los usuarios de la hoja actual tendrán su campo de Unidad Organizativa con la ruta de la que se ha seleccionado.
 
 # Crear usuarios
 
 Por último, esta utilidad se encargará de validar los datos introducidos en la hoja de cálculo y de crear los usuarios en caso de que la validación sea correcta. Además, si el usuario se ha creado correctamente se enviará un correo electrónico a la dirección de contacto con las credenciales de acceso a su nueva cuenta.
+
+Si tenemos varias hojas dentro de una misma Spreadsheet, deberemos ejecutar esta utilidad en cada una de las que tengan usuarios a crear.
+</div>
