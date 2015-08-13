@@ -16,17 +16,25 @@ Algunos de estos campos deberán ser cumplimentados de forma obligatoria y otros
 * <b>Nombre tutor 2</b>: nombre del segundo tutor legal.
 * <b>Apellidos tutor 2</b>: apellidos del segundo tutor legal.
 * <b>Correo de contacto</b>: correo al que se enviarán las credenciales del nuevo usuario para que pueda acceder a su cuenta, en caso de que se configure el envío de correo electrónico de bienvenida.
-* <b>Éxito</b>: este último campo no se debe tocar. Servirá para mostrar mensajes de error cuando haya algún problema al crear el nuevo usuario.
+* <b>Éxito</b>: este último campo no se debe tocar. Servirá para mostrar mensajes de error cuando haya algún problema al crear el nuevo usuario, o de éxito si todo va bien.
 
-# Elegir Unidad Organizativa
+# 2.- Selecciona Unidad Organizativa
 
-Antes de crear los usuarios se debe seleccionar la Unidad Organizativa donde van a ser emplazados. Antes hablamos que se podía escribir la ruta de la U.O. de forma manual pero que también podríamos usar la utilidad que tiene incorporada el complemento.
+Aquí podrás elegir en qué unidad organizativa se van a emplazar los nuevos usuarios de la hoja actual.
 
-Esta utilidad cambiará el valor de dicho campo en esa hoja de cálculo para todos los usuarios a crear. Lo recomendable entonces es que crees diferentes hojas en la misma Spreadsheet y que vayas cumplimentando los datos de los usuarios en función de la Unidad Organizativa a la que vayan a pertenecer. Cuando ya hayas cumplimentado los datos, en cada hoja seleccionas la Unidad Organizativa en la que se emplazarán.
+Al pulsar en el botón "Seleccionar", se abre un cuadro de diálogo que tiene un menú desplegable. Este desplegable contiene todas las unidades organizativas de tu dominio, ordenadas por el nombre. Elige la que consideres oportuno y pulsa en "Seleccionar" para establecer el valor del campo "Unidad Organizativa" de todos los usuarios.
 
-Para seleccionar la Unidad Organizativa, selecciona la opción correspondiente en el menú del complemento. Se abrirá un cuadro de diálogo en el que habrás de pulsar el botón "Cargar Un. Org." para que aparezcan todas las unidades organizativas de tu dominio en el desplegable de la izquierda. Elige una y pulsa el botón "Seleccionar". El cuadro de diálogo se cerrará y todos los usuarios de la hoja actual tendrán su campo de Unidad Organizativa con la ruta de la que se ha seleccionado.
+Además, tiene la opción de actualizar las unidades organizativas. ¿Para qué? Muy sencillo: si no existe la unidad organizativa en la que quieres crear los usuarios, puedes ir a tu consola de Google Apps, crearla y pulsar en el botón "Actualizar" del cuadro de diálogo del complemento para que se carguen también las nuevas unidades organizativas que hayas creado.
 
-# Crear usuarios
+Cuando termines pulsa en "Hecho".
+
+# 3.- Configura el complemento
+
+Puedes configurar si enviar o no un correo electrónico de bienvenida al usuario en el momento de la creación de su cuenta, con sus credenciales de acceso.
+
+Si decides enviar los mensajes, debes decidir si quieres poner limite al uso de tu cuota diaria de envío de correo electrónico.
+
+# 4.- Crea los usuarios
 
 Por último, esta utilidad se encargará de validar los datos introducidos en la hoja de cálculo y de crear los usuarios en caso de que la validación sea correcta. Además, si el usuario se ha creado correctamente se enviará un correo electrónico a la dirección de contacto con las credenciales de acceso a su nueva cuenta.
 
