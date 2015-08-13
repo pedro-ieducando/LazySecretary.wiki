@@ -22,7 +22,7 @@ Algunos de estos campos deberán ser cumplimentados de forma obligatoria y otros
 
 Aquí podrás elegir en qué unidad organizativa se van a emplazar los nuevos usuarios de la hoja actual.
 
-Al pulsar en el botón "Seleccionar", se abre un cuadro de diálogo que tiene un menú desplegable. Este desplegable contiene todas las unidades organizativas de tu dominio, ordenadas por el nombre. Elige la que consideres oportuno y pulsa en "Seleccionar" para establecer el valor del campo "Unidad Organizativa" de todos los usuarios.
+Al pulsar en el botón "<b>Seleccionar</b>" de la barra lateral, se abre un cuadro de diálogo que tiene un menú desplegable. Este desplegable contiene todas las unidades organizativas de tu dominio, ordenadas por el nombre. Elige la que consideres oportuno y pulsa "<b>Seleccionar</b>" en el cuadro de diálogo para establecer la seleccionada en el campo "Unidad Organizativa" de cada uno de los usuarios.
 
 Además, tiene la opción de actualizar las unidades organizativas. ¿Para qué? Muy sencillo: si no existe la unidad organizativa en la que quieres crear los usuarios, puedes ir a tu consola de Google Apps, crearla y pulsar en el botón "Actualizar" del cuadro de diálogo del complemento para que se carguen también las nuevas unidades organizativas que hayas creado.
 
