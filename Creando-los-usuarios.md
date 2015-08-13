@@ -4,7 +4,7 @@ El complemento te guiará por una serie de pasos que deberás completar ordenada
 
 Al instalar el complemento, en la primera fila de la nueva hoja que se crea, se habrán rellenado una serie de campos para indicarte de qué manera cumplimentarla.
 
-Algunos de estos campos deberán ser cumplimentados de forma obligatoria y otros podrán quedar vacíos. Para diferenciarlos fíjate en el * al final de cada campo. Los campos vacíos no se van a usar en la creación de nuevos usuarios, pero puede ser útil tenerlos para tener más información sobre los mismos. Los campos que se crearán serán:
+Algunos de estos campos deberán ser cumplimentados de forma obligatoria y otros podrán quedar vacíos. Para diferenciarlos fíjate en el <b>*</b> al final de cada campo. Los campos vacíos no se van a usar en la creación de nuevos usuarios, pero puede ser útil tenerlos para tener más información sobre los mismos. Los campos que se crearán serán:
 * <b>Nombre de usuario *</b>: nombre que tendrá el nuevo usuario en el dominio. Por ejemplo, si queremos crear a "judith.smith@example.com", entonces el nombre de usuario es "judith.smith".
 * <b>Contraseña *</b>: contraseña asignada a la nueva cuenta. Debe ser una contraseña válida y segura.
 * <b>Nombre *</b>: nombre del usuario. Por ejemplo "Judith".
@@ -26,9 +26,9 @@ Aquí podrás elegir en qué unidad organizativa se van a emplazar los nuevos us
 
 Al pulsar en el botón "<b>Seleccionar</b>" de la barra lateral, se abre un cuadro de diálogo que tiene un menú desplegable. Este desplegable contiene todas las unidades organizativas de tu dominio, ordenadas por el nombre. Elige la que consideres oportuno y pulsa "<b>Seleccionar</b>" en el cuadro de diálogo para establecer la seleccionada en el campo "Unidad Organizativa" de cada uno de los usuarios.
 
-Además, tiene la opción de actualizar las unidades organizativas. ¿Para qué? Muy sencillo: si no existe la unidad organizativa en la que quieres crear los usuarios, puedes ir a tu consola de Google Apps, crearla y pulsar en el botón "Actualizar" del cuadro de diálogo del complemento para que se carguen también las nuevas unidades organizativas que hayas creado.
+Además, tiene la opción de actualizar las unidades organizativas. ¿Para qué? Muy sencillo: si no existe la unidad organizativa en la que quieres crear los usuarios, puedes ir a tu consola de Google Apps, crearla y pulsar en el botón "<b>Actualizar</b>" del cuadro de diálogo del complemento para que se carguen también las nuevas unidades organizativas que hayas creado.
 
-Cuando termines pulsa en "Hecho".
+Cuando termines pulsa en "<b>Hecho</b>".
 
 # 3.- Configura el complemento
 
@@ -43,4 +43,4 @@ Si decides no enviar correo electrónico de bienvenida, los usuarios se crearán
 
 # 4.- Crea los usuarios
 
-Este último paso se encargará de validar los datos introducidos en la hoja de cálculo y de crear los usuarios en caso de que la validación sea correcta. Al finalizar la ejecución se mostrará un mensaje en un cuadro de diálogo que informará del evento de finalización. Además mostrará cuantos usuarios se hán creado.
+En este último paso, al pulsar el botón "<b>Crear</b>", se validarán los datos introducidos en la hoja de cálculo y se crearán los usuarios en caso de que dicha validación sea correcta. Al finalizar la ejecución se mostrará un mensaje en un cuadro de diálogo que informará de la cantidad de usuarios creados.
