@@ -30,12 +30,17 @@ Cuando termines pulsa en "Hecho".
 
 # 3.- Configura el complemento
 
-Puedes configurar si enviar o no un correo electrónico de bienvenida al usuario en el momento de la creación de su cuenta, con sus credenciales de acceso.
+Puedes configurar si enviar o no un correo electrónico de bienvenida al usuario en el momento de la creación de su cuenta, con sus credenciales de acceso. Puedes seleccionar la opción que desees por medio de dos botones.
 
-Si decides enviar los mensajes, debes decidir si quieres poner limite al uso de tu cuota diaria de envío de correo electrónico.
+Si eliges enviar correo de bienvenida debes decidir si quieres poner limite o no al uso de tu cuota diaria de envío:
+ * Si escribes un número en el campo de texto que se te ofrece, estarás estableciendo un límite por debajo del cual no se enviarán correos electrónicos. Por ejemplo, supongamos que escribes 45 en el campo de texto: esto quiere decir que cuando te queden 45 mensajes o menos de tu cuota diaria de envío de mensajes el programa se pausará, y los usuarios que queden no se crearán por no poderles enviar el mensaje de bienvenida.
+
+ * En el caso de que no escribas nada en el campo de texto, se usará toda la cuota que sea necesaria. Cuando no te quede más cuota, los usuarios se seguirán creando aunque no se les envie el correo de bienvenida.
+
+Si decides no enviar correo electrónico de bienvenida, los usuarios se crearán directamente sin enviar mensajes de correo.
+
+<b>Importante</b>: si decides enviar correo electrónico, debes establecer obligatoriamente una dirección de contacto.
 
 # 4.- Crea los usuarios
 
-Por último, esta utilidad se encargará de validar los datos introducidos en la hoja de cálculo y de crear los usuarios en caso de que la validación sea correcta. Además, si el usuario se ha creado correctamente se enviará un correo electrónico a la dirección de contacto con las credenciales de acceso a su nueva cuenta.
-
-Si tenemos varias hojas dentro de una misma Spreadsheet, deberemos ejecutar esta utilidad en cada una de las que tengan usuarios a crear.
+Este último paso se encargará de validar los datos introducidos en la hoja de cálculo y de crear los usuarios en caso de que la validación sea correcta. Al finalizar la ejecución se mostrará un mensaje en un cuadro de diálogo que informará del evento de finalización. Además mostrará cuantos usuarios se hán creado.
