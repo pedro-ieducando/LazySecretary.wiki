@@ -1,3 +1,5 @@
+El complemento te guiará por una serie de pasos que deberás completar ordenadamente. Son los siguientes:
+
 # 1.- Rellena la hoja de cálculo
 
 Al instalar el complemento, en la primera fila de la nueva hoja que se crea, se habrán rellenado una serie de campos para indicarte de qué manera cumplimentarla.
@@ -32,14 +34,12 @@ Cuando termines pulsa en "Hecho".
 
 Puedes configurar si enviar o no un correo electrónico de bienvenida al usuario en el momento de la creación de su cuenta, con sus credenciales de acceso. Puedes seleccionar la opción que desees por medio de dos botones.
 
-Si eliges enviar correo de bienvenida debes decidir si quieres poner limite o no al uso de tu cuota diaria de envío:
- * Si escribes un número en el campo de texto que se te ofrece, estarás estableciendo un límite por debajo del cual no se enviarán correos electrónicos. Por ejemplo, supongamos que escribes 45 en el campo de texto: esto quiere decir que cuando te queden 45 mensajes o menos de tu cuota diaria de envío de mensajes el programa se pausará, y los usuarios que queden no se crearán por no poderles enviar el mensaje de bienvenida.
+Si decides enviar correo de bienvenida debes elegir si quieres establecer un limite o no al uso de tu cuota diaria de envío de correos electrónicos:
+ * <b>Establecer limite</b>: escribe un número en el campo de texto que se te ofrece. Si tu cuota está por debajo de este número ya no se crearán más usuarios ni se enviarán más correos electrónicos. Por ejemplo, supongamos que escribes 45 en el campo de texto: esto quiere decir que cuando te queden 45 mensajes o menos de tu cuota diaria el programa parará su ejecución aunque queden más usuarios por crear. <b>Importante</b>: con esta opción activa deberás establecer obligatoriamente una dirección de contacto válida.
 
- * En el caso de que no escribas nada en el campo de texto, se usará toda la cuota que sea necesaria. Cuando no te quede más cuota, los usuarios se seguirán creando aunque no se les envie el correo de bienvenida.
+ * <b>No establecer límite</b>: no escribas nada en el campo de texto para usar la cuota que sea necesaria. Cuando no te quede más cuota, los usuarios que queden se seguirán creando pero no recibirán el correo de bienvenida.
 
 Si decides no enviar correo electrónico de bienvenida, los usuarios se crearán directamente sin enviar mensajes de correo.
-
-<b>Importante</b>: si decides enviar correo electrónico, debes establecer obligatoriamente una dirección de contacto.
 
 # 4.- Crea los usuarios
 
