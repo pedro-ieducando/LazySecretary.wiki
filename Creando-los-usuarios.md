@@ -1,34 +1,28 @@
-El complemento te guiará por una serie de pasos que deberás completar ordenadamente. Son los siguientes:
+El complemento te guiará por una serie de pasos que deberás completar ordenadamente:
 
-# 1.- Rellena la hoja de cálculo
+# 1.- Inicializa la hoja de cálculo
 
-Al instalar el complemento, en la primera fila de la nueva hoja que se crea, se habrán rellenado una serie de campos para indicarte de qué manera cumplimentarla.
+Al instalar el complemento se abrirá un barra lateral que te guiará por todo el proceso. El primer paso será incializar una hoja para que aparezcan en la primera fila el nombre de los campos que se deberán cumplimentar.
 
-Algunos de estos campos deberán ser cumplimentados de forma obligatoria y otros podrán quedar vacíos. Para diferenciarlos fíjate en el <b>*</b> al final de cada campo. Los campos vacíos no se van a usar en la creación de nuevos usuarios, pero puede ser útil tenerlos para tener más información sobre los mismos. Los campos que se crearán serán:
+# 2.- Aportando información
+
+Algunos de estos campos deberán ser cumplimentados de forma obligatoria y otros podrán quedar vacíos. Para diferenciarlos fíjate en el <b>*</b> al final de cada campo. Los campos no obligatorios no se van a usar en la creación de nuevos usuarios, pero puede ser útil tenerlos cumplimentados para tener más información sobre los mismos. Los campos que se crearán serán:
 * <b>Nombre de usuario *</b>: nombre que tendrá el nuevo usuario en el dominio. Por ejemplo, si queremos crear a "judith.smith@example.com", entonces el nombre de usuario es "judith.smith".
 * <b>Contraseña *</b>: contraseña asignada a la nueva cuenta. Debe ser una contraseña válida y segura.
 * <b>Nombre *</b>: nombre del usuario. Por ejemplo "Judith".
 * <b>Apellidos *</b>: apellidos del usuario. Por ejemplo "Smith".
-* <b>Dominio *</b>: dominio en el que se creará la cuenta. Puede ser que tu dominio de Google Apps tenga diferentes alias de dominio activo, por lo que tendrás que decidir en que dominio se va a crear la cuenta del nuevo usuario. Para el ejemplo de "judith.smith@example.com" el dominio sería "example.com", sin el carácter @.
-* <b>Unidad organizativa *</b>: no rellenes este campo a mano, en el Paso 2 se describe cómo hacerlo.
+* <b>Correo de contacto</b>: correo al que se enviarán las credenciales del nuevo usuario para que pueda acceder a su cuenta recién creada, en caso de que decidas enviar correos electrónicos de bienvenida.
 * <b>Centro</b>: centro de trabajo o educativo al que pertenece.
 * <b>Grupo</b>: grupo de usuarios al que va a pertenecer.
 * <b>Nombre tutor 1</b>: nombre del primer tutor legal del usuario (este campo y los tres siguientes están pensados para cuando el usuario es un alumno de un centro educativo).
 * <b>Apellidos tutor 1</b>: apellidos del primer tutor legal .
 * <b>Nombre tutor 2</b>: nombre del segundo tutor legal.
 * <b>Apellidos tutor 2</b>: apellidos del segundo tutor legal.
-* <b>Correo de contacto</b>: correo al que se enviarán las credenciales del nuevo usuario para que pueda acceder a su cuenta, en caso de que se configure el envío de correo electrónico de bienvenida.
 * <b>Éxito</b>: este último campo no se debe tocar. Servirá para mostrar mensajes de error cuando haya algún problema al crear el nuevo usuario, o de éxito si todo va bien.
 
-# 2.- Selecciona Unidad Organizativa
+# 3.- Selecciona Unidad Organizativa
 
-Aquí podrás elegir en qué unidad organizativa se van a emplazar los nuevos usuarios de la hoja actual.
-
-Al pulsar en el botón "<b>Seleccionar</b>" de la barra lateral, se abre un cuadro de diálogo que tiene un menú desplegable. Este desplegable contiene todas las unidades organizativas de tu dominio, ordenadas por el nombre. Elige la que consideres oportuno y pulsa "<b>Seleccionar</b>" en el cuadro de diálogo para establecer la seleccionada en el campo "Unidad Organizativa" de cada uno de los usuarios.
-
-Además, tiene la opción de actualizar las unidades organizativas. ¿Para qué? Muy sencillo: si no existe la unidad organizativa en la que quieres crear los usuarios, puedes ir a tu consola de Google Apps, crearla y pulsar en el botón "<b>Actualizar</b>" del cuadro de diálogo del complemento para que se carguen también las nuevas unidades organizativas que hayas creado.
-
-Cuando termines pulsa en "<b>Hecho</b>".
+Tienes un menú desplegable con todas las unidades organizativas de tu dominio. Busca aquella en la que quieras introducir los nuevos usuarios. Ten en cuenta que todos los usuarios de la hoja se insertarán en la misma unidad organizativa. Si quieres crear usuarios en otras unidades organizativas, es mejor ponerlos en hojas separadas.
 
 # 3.- Configura el complemento
 
