@@ -20,14 +20,12 @@ Algunos de estos campos deberán ser cumplimentados de forma obligatoria y otros
 * <b>Apellidos tutor 2</b>: apellidos del segundo tutor legal.
 * <b>Éxito</b>: este último campo no se debe tocar. Servirá para mostrar mensajes de error cuando haya algún problema al crear el nuevo usuario, o de éxito si todo va bien.
 
-# 3.- Selecciona Unidad Organizativa
+# 3.- Configurando
 
 Tienes un menú desplegable con todas las unidades organizativas de tu dominio. Busca aquella en la que quieras introducir los nuevos usuarios. Ten en cuenta que todos los usuarios de la hoja se insertarán en la misma unidad organizativa. Si quieres crear usuarios en otras unidades organizativas, será recomendable ponerlos en hojas separadas.
 
-# 3.- Configura el complemento
-
-Puedes configurar si enviar o no un correo electrónico de bienvenida al usuario en el momento de la creación de su cuenta con sus credenciales de acceso. Puedes seleccionar la opción que desees por medio de una casilla de verificación. Si decides no hacerlo, los usuarios se crearán directamente sin enviar nada.
+También puedes decidir si enviar o no un correo electrónico de bienvenida a cada usuario en el momento de la creación de su cuenta con las credenciales de acceso. Puedes seleccionar la opción que desees por medio de una casilla de verificación. Si decides no hacerlo, los usuarios se crearán directamente sin enviar nada.
 
 # 4.- Crea los usuarios
 
-En este último paso, al pulsar el botón "<b>Crear</b>", se validarán los datos introducidos de la hoja de cálculo y se crearán los usuarios en caso de que dicha validación sea correcta. Al finalizar la ejecución se mostrará un mensaje en un cuadro de diálogo que informará de la cantidad de usuarios creados.
+Cuando lo tengas todo listo pulsa el botón "<b>Crear</b>". Se validarán los datos introducidos de la hoja de cálculo y se crearán los usuarios en caso de que dicha validación sea correcta. Al finalizar la ejecución se mostrará un mensaje en un cuadro de diálogo que informará de la cantidad de usuarios creados.
